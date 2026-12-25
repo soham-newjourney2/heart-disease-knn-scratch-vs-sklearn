@@ -80,7 +80,7 @@ Models were evaluated on a held-out test split ($20\%$). Hyperparameter search s
 ### To run the project locally:
 
 ```bash
-git clone [https://github.com/soham-newjourney2/heart-disease-knn-scratch-vs-sklearn.git](https://github.com/soham-newjourney2/heart-disease-knn-scratch-vs-sklearn.git)
+git clone https://github.com/soham-newjourney2/heart-disease-knn-scratch-vs-sklearn.git
 cd heart-disease-knn-scratch-vs-sklearn
 pip install numpy pandas matplotlib seaborn scikit-learn
 jupyter notebook
